@@ -1,6 +1,7 @@
 ---
 permalink: /personal-scratch-space/
 title: "Personal Scratch Space"
+published: false
 author_profile: true
 ---
 
