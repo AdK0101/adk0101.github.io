@@ -3,7 +3,7 @@ title: "Typological Feature Prediction with Large Language Models: An In-Context
 collection: publications
 category: conferences
 permalink: /publication/2026-emnlp-typological-feature-prediction
-excerpt: "Large language models predicted missing typological features more accurately when their prompts included examples from related or geographically nearby languages. Most of the models’ explanations were consistent with the evidence in the prompt."
+excerpt: "We show that LLMs are not intrinsically good at predicting typological features, but when presented with appropriate evidence in-context, they become state-of-the-art."
 date: 2026-10-25
 venue: "Empirical Methods in Natural Language Processing (EMNLP)"
 paperurl: "https://arxiv.org/abs/2609.03775"

@@ -3,7 +3,7 @@ title: "Language Distances are Practical for Equitable Cross-Lingual Transfer"
 collection: publications
 category: workshops
 permalink: /publication/2026-mrl-language-distances
-excerpt: "Across ten cross-lingual tasks, combining language distances to select a source language narrowed the transfer performance gap between high- and low-resource languages. Training a ranking model narrowed the gap further."
+excerpt: "We show that language distance based rankers for selecting transfer langauges are effective in low-resource settings, across ten cross-lingual tasks. We display a tradeoff between requiring training and performance equity across two scales: resource level and NLP task differences."
 date: 2026-10-28
 venue: "Multilingual Representation Learning (MRL) Workshop at EMNLP"
 paperurl: "https://arxiv.org/pdf/2609.32331"
